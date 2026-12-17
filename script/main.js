@@ -2,7 +2,7 @@
 function Character(name, hp){
     // TODO: Guard against calling Character without `new` using `new.target`
     this.name = name;
-    this.hp;
+    this.hp = hp;
 }
 
 //TODO: Add a shared method `status()` on Character.prototype the returns
@@ -18,4 +18,5 @@ Character.prototype.status = function{
 function Hero(name, hp, role){
     //TODO: Guard with `new.terget`
     //TODO: Call `Charcter.call(this, name, hp)` so `this.name` and `this.hp` are 
+    this.role = role;
 }
